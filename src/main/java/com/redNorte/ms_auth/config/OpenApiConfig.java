@@ -23,7 +23,7 @@ public class OpenApiConfig {
                                 .name("Equipo RedNorte")
                                 .email("contacto@rednorte.cl")))
                 .servers(List.of(
-                        new Server().url("http://localhost:8084").description("Servidor local")
+                        new Server().url("http://localhost:8086").description("Servidor local")
                 ));
     }
 }
